@@ -1,4 +1,6 @@
-# c3DQN
+# c3DQN: Constrained Dueling Double Deep Q-Network
+
+c3DQN was developed for multimodal traffic signal control, initially for an isolated intersection.
 
 ## Citation
 
@@ -13,3 +15,4 @@
   doi = {10.1016/j.eswa.2025.127676},
   author = {Runhao Zhou and Tobias Nousch and Lei Wei and Meng Wang}
 }
+```
